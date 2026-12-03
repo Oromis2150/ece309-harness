@@ -79,7 +79,19 @@ private:
         MemoryRecord rec;
         Node*        left = nullptr;
         Node*        right = nullptr;
+        int          height = 1;
     };
+
+    static int node_height(const Node* n) noexcept;
+    static int balance(const Node* n) noexcept;
+    static void refresh(Node* n) noexcept;
+    static Node* rotate_left(Node* n) noexcept;
+    static Node* rotate_right(Node* n) noexcept;
+    static Node* rebalance(Node* n) noexcept;
+    static bool insert_at(Node*& n, MemoryRecord& rec);
+    static bool remove_at(Node*& n, std::uint64_t id);
+    static void visit(const Node* n, const std::function<void(const MemoryRecord&)>& fn);
+    static void destroy(Node* n) noexcept;
 
     Node*       root_ = nullptr;
     std::size_t count_ = 0;
