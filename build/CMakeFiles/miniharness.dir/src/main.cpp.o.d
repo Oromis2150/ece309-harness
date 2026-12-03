@@ -224,4 +224,20 @@ CMakeFiles/miniharness.dir/src/main.cpp.o: \
  /home/oromis/ece309/ece309-harness/include/model/replay_client.h \
  /home/oromis/ece309/ece309-harness/include/model/scripted_client.h \
  /home/oromis/ece309/ece309-harness/include/tools/builtin_tools.h \
+ /home/oromis/ece309/ece309-harness/include/memory/memory_store.h \
+ /home/oromis/ece309/ece309-harness/include/memory/memory_index.h \
+ /home/oromis/ece309/ece309-harness/include/policy/audit_log.h \
+ /home/oromis/ece309/ece309-harness/include/policy/policy.h \
+ /usr/include/c++/15/chrono \
+ /home/oromis/ece309/ece309-harness/include/policy/policies.h \
+ /usr/include/c++/15/queue /usr/include/c++/15/deque \
+ /usr/include/c++/15/bits/stl_deque.h /usr/include/c++/15/bits/deque.tcc \
+ /usr/include/c++/15/bits/stl_heap.h /usr/include/c++/15/bits/stl_queue.h \
+ /usr/include/c++/15/unordered_set \
+ /usr/include/c++/15/bits/unordered_set.h \
+ /home/oromis/ece309/ece309-harness/include/policy/policy_chain.h \
+ /home/oromis/ece309/ece309-harness/include/skills/skill_catalog.h \
+ /home/oromis/ece309/ece309-harness/include/skills/dep_graph.h \
+ /home/oromis/ece309/ece309-harness/include/skills/skill_index.h \
+ /home/oromis/ece309/ece309-harness/include/util/lru_cache.h \
  /usr/include/c++/15/iostream

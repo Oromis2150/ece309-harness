@@ -50,6 +50,7 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/harness_core.dir/DependInfo.cmake"
   "CMakeFiles/miniharness.dir/DependInfo.cmake"
   "CMakeFiles/test_p2.dir/DependInfo.cmake"
-  "CMakeFiles/test_p3.dir/DependInfo.cmake"
   "CMakeFiles/test_loop.dir/DependInfo.cmake"
+  "CMakeFiles/test_final.dir/DependInfo.cmake"
+  "CMakeFiles/test_p3.dir/DependInfo.cmake"
   )

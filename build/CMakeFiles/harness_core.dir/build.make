@@ -142,10 +142,178 @@ CMakeFiles/harness_core.dir/src/tools/calculator_eval.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/tools/calculator_eval.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/tools/calculator_eval.cpp -o CMakeFiles/harness_core.dir/src/tools/calculator_eval.cpp.s
 
+CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o: /home/oromis/ece309/ece309-harness/src/memory/memory_index.cpp
+CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o -MF CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o.d -o CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o -c /home/oromis/ece309/ece309-harness/src/memory/memory_index.cpp
+
+CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/memory/memory_index.cpp > CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.i
+
+CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/memory/memory_index.cpp -o CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.s
+
+CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o: /home/oromis/ece309/ece309-harness/src/memory/context_builder.cpp
+CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o -MF CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o.d -o CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o -c /home/oromis/ece309/ece309-harness/src/memory/context_builder.cpp
+
+CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/memory/context_builder.cpp > CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.i
+
+CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/memory/context_builder.cpp -o CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.s
+
+CMakeFiles/harness_core.dir/src/policy/policies.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/policy/policies.cpp.o: /home/oromis/ece309/ece309-harness/src/policy/policies.cpp
+CMakeFiles/harness_core.dir/src/policy/policies.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/harness_core.dir/src/policy/policies.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/policy/policies.cpp.o -MF CMakeFiles/harness_core.dir/src/policy/policies.cpp.o.d -o CMakeFiles/harness_core.dir/src/policy/policies.cpp.o -c /home/oromis/ece309/ece309-harness/src/policy/policies.cpp
+
+CMakeFiles/harness_core.dir/src/policy/policies.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/policy/policies.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/policy/policies.cpp > CMakeFiles/harness_core.dir/src/policy/policies.cpp.i
+
+CMakeFiles/harness_core.dir/src/policy/policies.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/policy/policies.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/policy/policies.cpp -o CMakeFiles/harness_core.dir/src/policy/policies.cpp.s
+
+CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o: /home/oromis/ece309/ece309-harness/src/policy/policy_chain.cpp
+CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o -MF CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o.d -o CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o -c /home/oromis/ece309/ece309-harness/src/policy/policy_chain.cpp
+
+CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/policy/policy_chain.cpp > CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.i
+
+CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/policy/policy_chain.cpp -o CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.s
+
+CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o: /home/oromis/ece309/ece309-harness/src/skills/dep_graph.cpp
+CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o -MF CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o.d -o CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o -c /home/oromis/ece309/ece309-harness/src/skills/dep_graph.cpp
+
+CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/skills/dep_graph.cpp > CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.i
+
+CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/skills/dep_graph.cpp -o CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.s
+
+CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o: /home/oromis/ece309/ece309-harness/src/skills/skill_index.cpp
+CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o -MF CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o.d -o CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o -c /home/oromis/ece309/ece309-harness/src/skills/skill_index.cpp
+
+CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/skills/skill_index.cpp > CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.i
+
+CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/skills/skill_index.cpp -o CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.s
+
+CMakeFiles/harness_core.dir/src/util/text.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/util/text.cpp.o: /home/oromis/ece309/ece309-harness/src/util/text.cpp
+CMakeFiles/harness_core.dir/src/util/text.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/harness_core.dir/src/util/text.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/util/text.cpp.o -MF CMakeFiles/harness_core.dir/src/util/text.cpp.o.d -o CMakeFiles/harness_core.dir/src/util/text.cpp.o -c /home/oromis/ece309/ece309-harness/src/util/text.cpp
+
+CMakeFiles/harness_core.dir/src/util/text.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/util/text.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/util/text.cpp > CMakeFiles/harness_core.dir/src/util/text.cpp.i
+
+CMakeFiles/harness_core.dir/src/util/text.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/util/text.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/util/text.cpp -o CMakeFiles/harness_core.dir/src/util/text.cpp.s
+
+CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o: /home/oromis/ece309/ece309-harness/src/memory/memory_store.cpp
+CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o -MF CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o.d -o CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o -c /home/oromis/ece309/ece309-harness/src/memory/memory_store.cpp
+
+CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/memory/memory_store.cpp > CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.i
+
+CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/memory/memory_store.cpp -o CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.s
+
+CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o: /home/oromis/ece309/ece309-harness/src/policy/audit_log.cpp
+CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o -MF CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o.d -o CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o -c /home/oromis/ece309/ece309-harness/src/policy/audit_log.cpp
+
+CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/policy/audit_log.cpp > CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.i
+
+CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/policy/audit_log.cpp -o CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.s
+
+CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o: /home/oromis/ece309/ece309-harness/src/skills/skill_catalog.cpp
+CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o -MF CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o.d -o CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o -c /home/oromis/ece309/ece309-harness/src/skills/skill_catalog.cpp
+
+CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/skills/skill_catalog.cpp > CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.i
+
+CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/skills/skill_catalog.cpp -o CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.s
+
+CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o: /home/oromis/ece309/ece309-harness/src/skills/skill_index_linear.cpp
+CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o -MF CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o.d -o CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o -c /home/oromis/ece309/ece309-harness/src/skills/skill_index_linear.cpp
+
+CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/skills/skill_index_linear.cpp > CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.i
+
+CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/skills/skill_index_linear.cpp -o CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.s
+
+CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o: CMakeFiles/harness_core.dir/flags.make
+CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o: /home/oromis/ece309/ece309-harness/src/tools/agent_tools.cpp
+CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o -MF CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o.d -o CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o -c /home/oromis/ece309/ece309-harness/src/tools/agent_tools.cpp
+
+CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/oromis/ece309/ece309-harness/src/tools/agent_tools.cpp > CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.i
+
+CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/oromis/ece309/ece309-harness/src/tools/agent_tools.cpp -o CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.s
+
 CMakeFiles/harness_core.dir/src/json/json_value.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/json/json_value.cpp.o: /home/oromis/ece309/ece309-harness/src/json/json_value.cpp
 CMakeFiles/harness_core.dir/src/json/json_value.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/harness_core.dir/src/json/json_value.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/harness_core.dir/src/json/json_value.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/json/json_value.cpp.o -MF CMakeFiles/harness_core.dir/src/json/json_value.cpp.o.d -o CMakeFiles/harness_core.dir/src/json/json_value.cpp.o -c /home/oromis/ece309/ece309-harness/src/json/json_value.cpp
 
 CMakeFiles/harness_core.dir/src/json/json_value.cpp.i: cmake_force
@@ -159,7 +327,7 @@ CMakeFiles/harness_core.dir/src/json/json_value.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o: /home/oromis/ece309/ece309-harness/src/tools/workspace_provided.cpp
 CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o -MF CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o.d -o CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o -c /home/oromis/ece309/ece309-harness/src/tools/workspace_provided.cpp
 
 CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.i: cmake_force
@@ -173,7 +341,7 @@ CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o: /home/oromis/ece309/ece309-harness/src/tools/calculator_tokenize.cpp
 CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o -MF CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o.d -o CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o -c /home/oromis/ece309/ece309-harness/src/tools/calculator_tokenize.cpp
 
 CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.i: cmake_force
@@ -187,7 +355,7 @@ CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.o: /home/oromis/ece309/ece309-harness/src/tools/calculator_tool.cpp
 CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.o -MF CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.o.d -o CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.o -c /home/oromis/ece309/ece309-harness/src/tools/calculator_tool.cpp
 
 CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.i: cmake_force
@@ -201,7 +369,7 @@ CMakeFiles/harness_core.dir/src/tools/calculator_tool.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.o: /home/oromis/ece309/ece309-harness/src/tools/file_tools.cpp
 CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.o -MF CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.o.d -o CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.o -c /home/oromis/ece309/ece309-harness/src/tools/file_tools.cpp
 
 CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.i: cmake_force
@@ -215,7 +383,7 @@ CMakeFiles/harness_core.dir/src/tools/file_tools.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o: /home/oromis/ece309/ece309-harness/src/tools/builtin_tools.cpp
 CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o -MF CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o.d -o CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o -c /home/oromis/ece309/ece309-harness/src/tools/builtin_tools.cpp
 
 CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.i: cmake_force
@@ -229,7 +397,7 @@ CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o: /home/oromis/ece309/ece309-harness/src/harness/tool_dispatcher.cpp
 CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o -MF CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o.d -o CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o -c /home/oromis/ece309/ece309-harness/src/harness/tool_dispatcher.cpp
 
 CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.i: cmake_force
@@ -243,7 +411,7 @@ CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/harness/harness.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/harness/harness.cpp.o: /home/oromis/ece309/ece309-harness/src/harness/harness.cpp
 CMakeFiles/harness_core.dir/src/harness/harness.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/harness_core.dir/src/harness/harness.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/harness_core.dir/src/harness/harness.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/harness/harness.cpp.o -MF CMakeFiles/harness_core.dir/src/harness/harness.cpp.o.d -o CMakeFiles/harness_core.dir/src/harness/harness.cpp.o -c /home/oromis/ece309/ece309-harness/src/harness/harness.cpp
 
 CMakeFiles/harness_core.dir/src/harness/harness.cpp.i: cmake_force
@@ -257,7 +425,7 @@ CMakeFiles/harness_core.dir/src/harness/harness.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o: /home/oromis/ece309/ece309-harness/src/harness/transcript.cpp
 CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o -MF CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o.d -o CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o -c /home/oromis/ece309/ece309-harness/src/harness/transcript.cpp
 
 CMakeFiles/harness_core.dir/src/harness/transcript.cpp.i: cmake_force
@@ -271,7 +439,7 @@ CMakeFiles/harness_core.dir/src/harness/transcript.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/model/model_client.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/model/model_client.cpp.o: /home/oromis/ece309/ece309-harness/src/model/model_client.cpp
 CMakeFiles/harness_core.dir/src/model/model_client.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/harness_core.dir/src/model/model_client.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/harness_core.dir/src/model/model_client.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/model/model_client.cpp.o -MF CMakeFiles/harness_core.dir/src/model/model_client.cpp.o.d -o CMakeFiles/harness_core.dir/src/model/model_client.cpp.o -c /home/oromis/ece309/ece309-harness/src/model/model_client.cpp
 
 CMakeFiles/harness_core.dir/src/model/model_client.cpp.i: cmake_force
@@ -285,7 +453,7 @@ CMakeFiles/harness_core.dir/src/model/model_client.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o: /home/oromis/ece309/ece309-harness/src/model/scripted_client.cpp
 CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o -MF CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o.d -o CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o -c /home/oromis/ece309/ece309-harness/src/model/scripted_client.cpp
 
 CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.i: cmake_force
@@ -299,7 +467,7 @@ CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.s: cmake_force
 CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o: CMakeFiles/harness_core.dir/flags.make
 CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o: /home/oromis/ece309/ece309-harness/src/model/replay_client.cpp
 CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o: CMakeFiles/harness_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o -MF CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o.d -o CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o -c /home/oromis/ece309/ece309-harness/src/model/replay_client.cpp
 
 CMakeFiles/harness_core.dir/src/model/replay_client.cpp.i: cmake_force
@@ -317,6 +485,18 @@ harness_core_OBJECTS = \
 "CMakeFiles/harness_core.dir/src/tools/tool_registry.cpp.o" \
 "CMakeFiles/harness_core.dir/src/tools/workspace.cpp.o" \
 "CMakeFiles/harness_core.dir/src/tools/calculator_eval.cpp.o" \
+"CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o" \
+"CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o" \
+"CMakeFiles/harness_core.dir/src/policy/policies.cpp.o" \
+"CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o" \
+"CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o" \
+"CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o" \
+"CMakeFiles/harness_core.dir/src/util/text.cpp.o" \
+"CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o" \
+"CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o" \
+"CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o" \
+"CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o" \
+"CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o" \
 "CMakeFiles/harness_core.dir/src/json/json_value.cpp.o" \
 "CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o" \
 "CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o" \
@@ -338,6 +518,18 @@ libharness_core.a: CMakeFiles/harness_core.dir/src/core/sentinel_scanner.cpp.o
 libharness_core.a: CMakeFiles/harness_core.dir/src/tools/tool_registry.cpp.o
 libharness_core.a: CMakeFiles/harness_core.dir/src/tools/workspace.cpp.o
 libharness_core.a: CMakeFiles/harness_core.dir/src/tools/calculator_eval.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/policy/policies.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/util/text.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o
+libharness_core.a: CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o
 libharness_core.a: CMakeFiles/harness_core.dir/src/json/json_value.cpp.o
 libharness_core.a: CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o
 libharness_core.a: CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o
@@ -352,7 +544,7 @@ libharness_core.a: CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o
 libharness_core.a: CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o
 libharness_core.a: CMakeFiles/harness_core.dir/build.make
 libharness_core.a: CMakeFiles/harness_core.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Linking CXX static library libharness_core.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Linking CXX static library libharness_core.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/harness_core.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/harness_core.dir/link.txt --verbose=$(VERBOSE)
 

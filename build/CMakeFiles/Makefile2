@@ -66,16 +66,18 @@ CMAKE_BINARY_DIR = /home/oromis/ece309/ece309-harness/build
 all: CMakeFiles/harness_core.dir/all
 all: CMakeFiles/miniharness.dir/all
 all: CMakeFiles/test_p2.dir/all
-all: CMakeFiles/test_p3.dir/all
 all: CMakeFiles/test_loop.dir/all
+all: CMakeFiles/test_final.dir/all
+all: CMakeFiles/test_p3.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/harness_core.dir/codegen
 codegen: CMakeFiles/miniharness.dir/codegen
 codegen: CMakeFiles/test_p2.dir/codegen
-codegen: CMakeFiles/test_p3.dir/codegen
 codegen: CMakeFiles/test_loop.dir/codegen
+codegen: CMakeFiles/test_final.dir/codegen
+codegen: CMakeFiles/test_p3.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -86,8 +88,9 @@ preinstall:
 clean: CMakeFiles/harness_core.dir/clean
 clean: CMakeFiles/miniharness.dir/clean
 clean: CMakeFiles/test_p2.dir/clean
-clean: CMakeFiles/test_p3.dir/clean
 clean: CMakeFiles/test_loop.dir/clean
+clean: CMakeFiles/test_final.dir/clean
+clean: CMakeFiles/test_p3.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -97,12 +100,12 @@ clean: CMakeFiles/test_loop.dir/clean
 CMakeFiles/harness_core.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 "Built target harness_core"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30 "Built target harness_core"
 .PHONY : CMakeFiles/harness_core.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/harness_core.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 18
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 30
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/harness_core.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 0
 .PHONY : CMakeFiles/harness_core.dir/rule
@@ -114,7 +117,7 @@ harness_core: CMakeFiles/harness_core.dir/rule
 # codegen rule for target.
 CMakeFiles/harness_core.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 "Finished codegen for target harness_core"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30 "Finished codegen for target harness_core"
 .PHONY : CMakeFiles/harness_core.dir/codegen
 
 # clean rule for target.
@@ -129,12 +132,12 @@ CMakeFiles/harness_core.dir/clean:
 CMakeFiles/miniharness.dir/all: CMakeFiles/harness_core.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/miniharness.dir/build.make CMakeFiles/miniharness.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/miniharness.dir/build.make CMakeFiles/miniharness.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=19,20 "Built target miniharness"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=31,32 "Built target miniharness"
 .PHONY : CMakeFiles/miniharness.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/miniharness.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 20
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 32
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/miniharness.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 0
 .PHONY : CMakeFiles/miniharness.dir/rule
@@ -146,7 +149,7 @@ miniharness: CMakeFiles/miniharness.dir/rule
 # codegen rule for target.
 CMakeFiles/miniharness.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/miniharness.dir/build.make CMakeFiles/miniharness.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=19,20 "Finished codegen for target miniharness"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=31,32 "Finished codegen for target miniharness"
 .PHONY : CMakeFiles/miniharness.dir/codegen
 
 # clean rule for target.
@@ -161,12 +164,12 @@ CMakeFiles/miniharness.dir/clean:
 CMakeFiles/test_p2.dir/all: CMakeFiles/harness_core.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p2.dir/build.make CMakeFiles/test_p2.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p2.dir/build.make CMakeFiles/test_p2.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=23,24 "Built target test_p2"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=37,38 "Built target test_p2"
 .PHONY : CMakeFiles/test_p2.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_p2.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 20
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 32
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_p2.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 0
 .PHONY : CMakeFiles/test_p2.dir/rule
@@ -178,7 +181,7 @@ test_p2: CMakeFiles/test_p2.dir/rule
 # codegen rule for target.
 CMakeFiles/test_p2.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p2.dir/build.make CMakeFiles/test_p2.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=23,24 "Finished codegen for target test_p2"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=37,38 "Finished codegen for target test_p2"
 .PHONY : CMakeFiles/test_p2.dir/codegen
 
 # clean rule for target.
@@ -187,50 +190,18 @@ CMakeFiles/test_p2.dir/clean:
 .PHONY : CMakeFiles/test_p2.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/test_p3.dir
-
-# All Build rule for target.
-CMakeFiles/test_p3.dir/all: CMakeFiles/harness_core.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=25,26 "Built target test_p3"
-.PHONY : CMakeFiles/test_p3.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/test_p3.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 20
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_p3.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 0
-.PHONY : CMakeFiles/test_p3.dir/rule
-
-# Convenience name for target.
-test_p3: CMakeFiles/test_p3.dir/rule
-.PHONY : test_p3
-
-# codegen rule for target.
-CMakeFiles/test_p3.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=25,26 "Finished codegen for target test_p3"
-.PHONY : CMakeFiles/test_p3.dir/codegen
-
-# clean rule for target.
-CMakeFiles/test_p3.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/clean
-.PHONY : CMakeFiles/test_p3.dir/clean
-
-#=============================================================================
 # Target rules for target CMakeFiles/test_loop.dir
 
 # All Build rule for target.
 CMakeFiles/test_loop.dir/all: CMakeFiles/harness_core.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_loop.dir/build.make CMakeFiles/test_loop.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_loop.dir/build.make CMakeFiles/test_loop.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=21,22 "Built target test_loop"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=35,36 "Built target test_loop"
 .PHONY : CMakeFiles/test_loop.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_loop.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 20
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 32
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_loop.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 0
 .PHONY : CMakeFiles/test_loop.dir/rule
@@ -242,13 +213,77 @@ test_loop: CMakeFiles/test_loop.dir/rule
 # codegen rule for target.
 CMakeFiles/test_loop.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_loop.dir/build.make CMakeFiles/test_loop.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=21,22 "Finished codegen for target test_loop"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=35,36 "Finished codegen for target test_loop"
 .PHONY : CMakeFiles/test_loop.dir/codegen
 
 # clean rule for target.
 CMakeFiles/test_loop.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_loop.dir/build.make CMakeFiles/test_loop.dir/clean
 .PHONY : CMakeFiles/test_loop.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/test_final.dir
+
+# All Build rule for target.
+CMakeFiles/test_final.dir/all: CMakeFiles/harness_core.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_final.dir/build.make CMakeFiles/test_final.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_final.dir/build.make CMakeFiles/test_final.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=33,34 "Built target test_final"
+.PHONY : CMakeFiles/test_final.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/test_final.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 32
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_final.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 0
+.PHONY : CMakeFiles/test_final.dir/rule
+
+# Convenience name for target.
+test_final: CMakeFiles/test_final.dir/rule
+.PHONY : test_final
+
+# codegen rule for target.
+CMakeFiles/test_final.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_final.dir/build.make CMakeFiles/test_final.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=33,34 "Finished codegen for target test_final"
+.PHONY : CMakeFiles/test_final.dir/codegen
+
+# clean rule for target.
+CMakeFiles/test_final.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_final.dir/build.make CMakeFiles/test_final.dir/clean
+.PHONY : CMakeFiles/test_final.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/test_p3.dir
+
+# All Build rule for target.
+CMakeFiles/test_p3.dir/all: CMakeFiles/harness_core.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=39,40 "Built target test_p3"
+.PHONY : CMakeFiles/test_p3.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/test_p3.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 32
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_p3.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/oromis/ece309/ece309-harness/build/CMakeFiles 0
+.PHONY : CMakeFiles/test_p3.dir/rule
+
+# Convenience name for target.
+test_p3: CMakeFiles/test_p3.dir/rule
+.PHONY : test_p3
+
+# codegen rule for target.
+CMakeFiles/test_p3.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/oromis/ece309/ece309-harness/build/CMakeFiles --progress-num=39,40 "Finished codegen for target test_p3"
+.PHONY : CMakeFiles/test_p3.dir/codegen
+
+# clean rule for target.
+CMakeFiles/test_p3.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/clean
+.PHONY : CMakeFiles/test_p3.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

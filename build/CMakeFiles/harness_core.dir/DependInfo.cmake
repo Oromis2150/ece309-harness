@@ -14,9 +14,20 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/oromis/ece309/ece309-harness/src/harness/tool_dispatcher.cpp" "CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/harness/tool_dispatcher.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/harness/transcript.cpp" "CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/harness/transcript.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/json/json_value.cpp" "CMakeFiles/harness_core.dir/src/json/json_value.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/json/json_value.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/memory/context_builder.cpp" "CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/memory/memory_index.cpp" "CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/memory/memory_store.cpp" "CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/model/model_client.cpp" "CMakeFiles/harness_core.dir/src/model/model_client.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/model/model_client.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/model/replay_client.cpp" "CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/model/replay_client.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/model/scripted_client.cpp" "CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/policy/audit_log.cpp" "CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/policy/policies.cpp" "CMakeFiles/harness_core.dir/src/policy/policies.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/policy/policies.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/policy/policy_chain.cpp" "CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/skills/dep_graph.cpp" "CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/skills/skill_catalog.cpp" "CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/skills/skill_index.cpp" "CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/skills/skill_index_linear.cpp" "CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/tools/agent_tools.cpp" "CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/tools/builtin_tools.cpp" "CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/tools/builtin_tools.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/tools/calculator_eval.cpp" "CMakeFiles/harness_core.dir/src/tools/calculator_eval.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/tools/calculator_eval.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/tools/calculator_tokenize.cpp" "CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/tools/calculator_tokenize.cpp.o.d"
@@ -25,6 +36,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/oromis/ece309/ece309-harness/src/tools/tool_registry.cpp" "CMakeFiles/harness_core.dir/src/tools/tool_registry.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/tools/tool_registry.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/tools/workspace.cpp" "CMakeFiles/harness_core.dir/src/tools/workspace.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/tools/workspace.cpp.o.d"
   "/home/oromis/ece309/ece309-harness/src/tools/workspace_provided.cpp" "CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.o.d"
+  "/home/oromis/ece309/ece309-harness/src/util/text.cpp" "CMakeFiles/harness_core.dir/src/util/text.cpp.o" "gcc" "CMakeFiles/harness_core.dir/src/util/text.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

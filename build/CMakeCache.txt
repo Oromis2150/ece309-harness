@@ -131,10 +131,10 @@ CMAKE_PROJECT_NAME:STATIC=MiniHarness
 CMAKE_PROJECT_SPDX_LICENSE:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_VERSION:STATIC=3.0
+CMAKE_PROJECT_VERSION:STATIC=4.0
 
 //Value Computed by CMake
-CMAKE_PROJECT_VERSION_MAJOR:STATIC=3
+CMAKE_PROJECT_VERSION_MAJOR:STATIC=4
 
 //Value Computed by CMake
 CMAKE_PROJECT_VERSION_MINOR:STATIC=0
@@ -227,6 +227,9 @@ MiniHarness_SOURCE_DIR:STATIC=/home/oromis/ece309/ece309-harness
 
 //Build with the instructor's P2 Conversation/SentinelScanner
 USE_P2_REFERENCE:BOOL=OFF
+
+//Build with the instructor's P3 ToolRegistry/Workspace::resolve/calc_evaluate
+USE_P3_REFERENCE:BOOL=OFF
 
 
 ########################

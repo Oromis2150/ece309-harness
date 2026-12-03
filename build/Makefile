@@ -166,19 +166,6 @@ test_p2/fast:
 .PHONY : test_p2/fast
 
 #=============================================================================
-# Target rules for targets named test_p3
-
-# Build rule for target.
-test_p3: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_p3
-.PHONY : test_p3
-
-# fast build rule for target.
-test_p3/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/build
-.PHONY : test_p3/fast
-
-#=============================================================================
 # Target rules for targets named test_loop
 
 # Build rule for target.
@@ -190,6 +177,32 @@ test_loop: cmake_check_build_system
 test_loop/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_loop.dir/build.make CMakeFiles/test_loop.dir/build
 .PHONY : test_loop/fast
+
+#=============================================================================
+# Target rules for targets named test_final
+
+# Build rule for target.
+test_final: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_final
+.PHONY : test_final
+
+# fast build rule for target.
+test_final/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_final.dir/build.make CMakeFiles/test_final.dir/build
+.PHONY : test_final/fast
+
+#=============================================================================
+# Target rules for targets named test_p3
+
+# Build rule for target.
+test_p3: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_p3
+.PHONY : test_p3
+
+# fast build rule for target.
+test_p3/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_p3.dir/build.make CMakeFiles/test_p3.dir/build
+.PHONY : test_p3/fast
 
 src/core/conversation.o: src/core/conversation.cpp.o
 .PHONY : src/core/conversation.o
@@ -359,6 +372,78 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/miniharness.dir/build.make CMakeFiles/miniharness.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/memory/context_builder.o: src/memory/context_builder.cpp.o
+.PHONY : src/memory/context_builder.o
+
+# target to build an object file
+src/memory/context_builder.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.o
+.PHONY : src/memory/context_builder.cpp.o
+
+src/memory/context_builder.i: src/memory/context_builder.cpp.i
+.PHONY : src/memory/context_builder.i
+
+# target to preprocess a source file
+src/memory/context_builder.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.i
+.PHONY : src/memory/context_builder.cpp.i
+
+src/memory/context_builder.s: src/memory/context_builder.cpp.s
+.PHONY : src/memory/context_builder.s
+
+# target to generate assembly for a file
+src/memory/context_builder.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/memory/context_builder.cpp.s
+.PHONY : src/memory/context_builder.cpp.s
+
+src/memory/memory_index.o: src/memory/memory_index.cpp.o
+.PHONY : src/memory/memory_index.o
+
+# target to build an object file
+src/memory/memory_index.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.o
+.PHONY : src/memory/memory_index.cpp.o
+
+src/memory/memory_index.i: src/memory/memory_index.cpp.i
+.PHONY : src/memory/memory_index.i
+
+# target to preprocess a source file
+src/memory/memory_index.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.i
+.PHONY : src/memory/memory_index.cpp.i
+
+src/memory/memory_index.s: src/memory/memory_index.cpp.s
+.PHONY : src/memory/memory_index.s
+
+# target to generate assembly for a file
+src/memory/memory_index.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/memory/memory_index.cpp.s
+.PHONY : src/memory/memory_index.cpp.s
+
+src/memory/memory_store.o: src/memory/memory_store.cpp.o
+.PHONY : src/memory/memory_store.o
+
+# target to build an object file
+src/memory/memory_store.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.o
+.PHONY : src/memory/memory_store.cpp.o
+
+src/memory/memory_store.i: src/memory/memory_store.cpp.i
+.PHONY : src/memory/memory_store.i
+
+# target to preprocess a source file
+src/memory/memory_store.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.i
+.PHONY : src/memory/memory_store.cpp.i
+
+src/memory/memory_store.s: src/memory/memory_store.cpp.s
+.PHONY : src/memory/memory_store.s
+
+# target to generate assembly for a file
+src/memory/memory_store.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/memory/memory_store.cpp.s
+.PHONY : src/memory/memory_store.cpp.s
+
 src/model/model_client.o: src/model/model_client.cpp.o
 .PHONY : src/model/model_client.o
 
@@ -430,6 +515,198 @@ src/model/scripted_client.s: src/model/scripted_client.cpp.s
 src/model/scripted_client.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/model/scripted_client.cpp.s
 .PHONY : src/model/scripted_client.cpp.s
+
+src/policy/audit_log.o: src/policy/audit_log.cpp.o
+.PHONY : src/policy/audit_log.o
+
+# target to build an object file
+src/policy/audit_log.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.o
+.PHONY : src/policy/audit_log.cpp.o
+
+src/policy/audit_log.i: src/policy/audit_log.cpp.i
+.PHONY : src/policy/audit_log.i
+
+# target to preprocess a source file
+src/policy/audit_log.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.i
+.PHONY : src/policy/audit_log.cpp.i
+
+src/policy/audit_log.s: src/policy/audit_log.cpp.s
+.PHONY : src/policy/audit_log.s
+
+# target to generate assembly for a file
+src/policy/audit_log.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/policy/audit_log.cpp.s
+.PHONY : src/policy/audit_log.cpp.s
+
+src/policy/policies.o: src/policy/policies.cpp.o
+.PHONY : src/policy/policies.o
+
+# target to build an object file
+src/policy/policies.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/policy/policies.cpp.o
+.PHONY : src/policy/policies.cpp.o
+
+src/policy/policies.i: src/policy/policies.cpp.i
+.PHONY : src/policy/policies.i
+
+# target to preprocess a source file
+src/policy/policies.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/policy/policies.cpp.i
+.PHONY : src/policy/policies.cpp.i
+
+src/policy/policies.s: src/policy/policies.cpp.s
+.PHONY : src/policy/policies.s
+
+# target to generate assembly for a file
+src/policy/policies.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/policy/policies.cpp.s
+.PHONY : src/policy/policies.cpp.s
+
+src/policy/policy_chain.o: src/policy/policy_chain.cpp.o
+.PHONY : src/policy/policy_chain.o
+
+# target to build an object file
+src/policy/policy_chain.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.o
+.PHONY : src/policy/policy_chain.cpp.o
+
+src/policy/policy_chain.i: src/policy/policy_chain.cpp.i
+.PHONY : src/policy/policy_chain.i
+
+# target to preprocess a source file
+src/policy/policy_chain.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.i
+.PHONY : src/policy/policy_chain.cpp.i
+
+src/policy/policy_chain.s: src/policy/policy_chain.cpp.s
+.PHONY : src/policy/policy_chain.s
+
+# target to generate assembly for a file
+src/policy/policy_chain.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/policy/policy_chain.cpp.s
+.PHONY : src/policy/policy_chain.cpp.s
+
+src/skills/dep_graph.o: src/skills/dep_graph.cpp.o
+.PHONY : src/skills/dep_graph.o
+
+# target to build an object file
+src/skills/dep_graph.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.o
+.PHONY : src/skills/dep_graph.cpp.o
+
+src/skills/dep_graph.i: src/skills/dep_graph.cpp.i
+.PHONY : src/skills/dep_graph.i
+
+# target to preprocess a source file
+src/skills/dep_graph.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.i
+.PHONY : src/skills/dep_graph.cpp.i
+
+src/skills/dep_graph.s: src/skills/dep_graph.cpp.s
+.PHONY : src/skills/dep_graph.s
+
+# target to generate assembly for a file
+src/skills/dep_graph.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/dep_graph.cpp.s
+.PHONY : src/skills/dep_graph.cpp.s
+
+src/skills/skill_catalog.o: src/skills/skill_catalog.cpp.o
+.PHONY : src/skills/skill_catalog.o
+
+# target to build an object file
+src/skills/skill_catalog.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.o
+.PHONY : src/skills/skill_catalog.cpp.o
+
+src/skills/skill_catalog.i: src/skills/skill_catalog.cpp.i
+.PHONY : src/skills/skill_catalog.i
+
+# target to preprocess a source file
+src/skills/skill_catalog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.i
+.PHONY : src/skills/skill_catalog.cpp.i
+
+src/skills/skill_catalog.s: src/skills/skill_catalog.cpp.s
+.PHONY : src/skills/skill_catalog.s
+
+# target to generate assembly for a file
+src/skills/skill_catalog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/skill_catalog.cpp.s
+.PHONY : src/skills/skill_catalog.cpp.s
+
+src/skills/skill_index.o: src/skills/skill_index.cpp.o
+.PHONY : src/skills/skill_index.o
+
+# target to build an object file
+src/skills/skill_index.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.o
+.PHONY : src/skills/skill_index.cpp.o
+
+src/skills/skill_index.i: src/skills/skill_index.cpp.i
+.PHONY : src/skills/skill_index.i
+
+# target to preprocess a source file
+src/skills/skill_index.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.i
+.PHONY : src/skills/skill_index.cpp.i
+
+src/skills/skill_index.s: src/skills/skill_index.cpp.s
+.PHONY : src/skills/skill_index.s
+
+# target to generate assembly for a file
+src/skills/skill_index.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/skill_index.cpp.s
+.PHONY : src/skills/skill_index.cpp.s
+
+src/skills/skill_index_linear.o: src/skills/skill_index_linear.cpp.o
+.PHONY : src/skills/skill_index_linear.o
+
+# target to build an object file
+src/skills/skill_index_linear.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.o
+.PHONY : src/skills/skill_index_linear.cpp.o
+
+src/skills/skill_index_linear.i: src/skills/skill_index_linear.cpp.i
+.PHONY : src/skills/skill_index_linear.i
+
+# target to preprocess a source file
+src/skills/skill_index_linear.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.i
+.PHONY : src/skills/skill_index_linear.cpp.i
+
+src/skills/skill_index_linear.s: src/skills/skill_index_linear.cpp.s
+.PHONY : src/skills/skill_index_linear.s
+
+# target to generate assembly for a file
+src/skills/skill_index_linear.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/skills/skill_index_linear.cpp.s
+.PHONY : src/skills/skill_index_linear.cpp.s
+
+src/tools/agent_tools.o: src/tools/agent_tools.cpp.o
+.PHONY : src/tools/agent_tools.o
+
+# target to build an object file
+src/tools/agent_tools.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.o
+.PHONY : src/tools/agent_tools.cpp.o
+
+src/tools/agent_tools.i: src/tools/agent_tools.cpp.i
+.PHONY : src/tools/agent_tools.i
+
+# target to preprocess a source file
+src/tools/agent_tools.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.i
+.PHONY : src/tools/agent_tools.cpp.i
+
+src/tools/agent_tools.s: src/tools/agent_tools.cpp.s
+.PHONY : src/tools/agent_tools.s
+
+# target to generate assembly for a file
+src/tools/agent_tools.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/tools/agent_tools.cpp.s
+.PHONY : src/tools/agent_tools.cpp.s
 
 src/tools/builtin_tools.o: src/tools/builtin_tools.cpp.o
 .PHONY : src/tools/builtin_tools.o
@@ -623,6 +900,54 @@ src/tools/workspace_provided.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/tools/workspace_provided.cpp.s
 .PHONY : src/tools/workspace_provided.cpp.s
 
+src/util/text.o: src/util/text.cpp.o
+.PHONY : src/util/text.o
+
+# target to build an object file
+src/util/text.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/util/text.cpp.o
+.PHONY : src/util/text.cpp.o
+
+src/util/text.i: src/util/text.cpp.i
+.PHONY : src/util/text.i
+
+# target to preprocess a source file
+src/util/text.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/util/text.cpp.i
+.PHONY : src/util/text.cpp.i
+
+src/util/text.s: src/util/text.cpp.s
+.PHONY : src/util/text.s
+
+# target to generate assembly for a file
+src/util/text.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/harness_core.dir/build.make CMakeFiles/harness_core.dir/src/util/text.cpp.s
+.PHONY : src/util/text.cpp.s
+
+tests/final/test_final.o: tests/final/test_final.cpp.o
+.PHONY : tests/final/test_final.o
+
+# target to build an object file
+tests/final/test_final.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_final.dir/build.make CMakeFiles/test_final.dir/tests/final/test_final.cpp.o
+.PHONY : tests/final/test_final.cpp.o
+
+tests/final/test_final.i: tests/final/test_final.cpp.i
+.PHONY : tests/final/test_final.i
+
+# target to preprocess a source file
+tests/final/test_final.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_final.dir/build.make CMakeFiles/test_final.dir/tests/final/test_final.cpp.i
+.PHONY : tests/final/test_final.cpp.i
+
+tests/final/test_final.s: tests/final/test_final.cpp.s
+.PHONY : tests/final/test_final.s
+
+# target to generate assembly for a file
+tests/final/test_final.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_final.dir/build.make CMakeFiles/test_final.dir/tests/final/test_final.cpp.s
+.PHONY : tests/final/test_final.cpp.s
+
 tests/p2/test_p2.o: tests/p2/test_p2.cpp.o
 .PHONY : tests/p2/test_p2.o
 
@@ -706,6 +1031,7 @@ help:
 	@echo "... test"
 	@echo "... harness_core"
 	@echo "... miniharness"
+	@echo "... test_final"
 	@echo "... test_loop"
 	@echo "... test_p2"
 	@echo "... test_p3"
@@ -730,6 +1056,15 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/memory/context_builder.o"
+	@echo "... src/memory/context_builder.i"
+	@echo "... src/memory/context_builder.s"
+	@echo "... src/memory/memory_index.o"
+	@echo "... src/memory/memory_index.i"
+	@echo "... src/memory/memory_index.s"
+	@echo "... src/memory/memory_store.o"
+	@echo "... src/memory/memory_store.i"
+	@echo "... src/memory/memory_store.s"
 	@echo "... src/model/model_client.o"
 	@echo "... src/model/model_client.i"
 	@echo "... src/model/model_client.s"
@@ -739,6 +1074,30 @@ help:
 	@echo "... src/model/scripted_client.o"
 	@echo "... src/model/scripted_client.i"
 	@echo "... src/model/scripted_client.s"
+	@echo "... src/policy/audit_log.o"
+	@echo "... src/policy/audit_log.i"
+	@echo "... src/policy/audit_log.s"
+	@echo "... src/policy/policies.o"
+	@echo "... src/policy/policies.i"
+	@echo "... src/policy/policies.s"
+	@echo "... src/policy/policy_chain.o"
+	@echo "... src/policy/policy_chain.i"
+	@echo "... src/policy/policy_chain.s"
+	@echo "... src/skills/dep_graph.o"
+	@echo "... src/skills/dep_graph.i"
+	@echo "... src/skills/dep_graph.s"
+	@echo "... src/skills/skill_catalog.o"
+	@echo "... src/skills/skill_catalog.i"
+	@echo "... src/skills/skill_catalog.s"
+	@echo "... src/skills/skill_index.o"
+	@echo "... src/skills/skill_index.i"
+	@echo "... src/skills/skill_index.s"
+	@echo "... src/skills/skill_index_linear.o"
+	@echo "... src/skills/skill_index_linear.i"
+	@echo "... src/skills/skill_index_linear.s"
+	@echo "... src/tools/agent_tools.o"
+	@echo "... src/tools/agent_tools.i"
+	@echo "... src/tools/agent_tools.s"
 	@echo "... src/tools/builtin_tools.o"
 	@echo "... src/tools/builtin_tools.i"
 	@echo "... src/tools/builtin_tools.s"
@@ -763,6 +1122,12 @@ help:
 	@echo "... src/tools/workspace_provided.o"
 	@echo "... src/tools/workspace_provided.i"
 	@echo "... src/tools/workspace_provided.s"
+	@echo "... src/util/text.o"
+	@echo "... src/util/text.i"
+	@echo "... src/util/text.s"
+	@echo "... tests/final/test_final.o"
+	@echo "... tests/final/test_final.i"
+	@echo "... tests/final/test_final.s"
 	@echo "... tests/p2/test_p2.o"
 	@echo "... tests/p2/test_p2.i"
 	@echo "... tests/p2/test_p2.s"

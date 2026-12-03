@@ -225,4 +225,6 @@ CMakeFiles/harness_core.dir/src/harness/harness.cpp.o: \
  /usr/include/c++/15/bits/algorithmfwd.h \
  /usr/include/c++/15/bits/stl_heap.h \
  /usr/include/c++/15/bits/uniform_int_dist.h \
- /usr/include/c++/15/pstl/glue_algorithm_defs.h
+ /usr/include/c++/15/pstl/glue_algorithm_defs.h \
+ /home/oromis/ece309/ece309-harness/include/memory/context_builder.h \
+ /home/oromis/ece309/ece309-harness/include/util/text.h
