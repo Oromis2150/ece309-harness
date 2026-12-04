@@ -20,6 +20,7 @@
 
 #pragma once
 #include <cstddef>
+#include <memory>
 #include <functional>
 #include <unordered_map>
 #include <utility>

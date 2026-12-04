@@ -78,7 +78,7 @@ bool DepGraph::order_from(const std::string& root, std::vector<std::string>* out
         } else if (mark.first->second == Color:: Gray) {
             const auto start = std::find_if(path.begin(), path.end(), [&](const Frame& frame) { return frame.name == child; });
             *error = "cycle: ";
-            for (auto it = start; it != path.end(); ++it) *error += it->name + " ->";
+            for (auto it = start; it != path.end(); ++it) *error += it->name + " -> ";
             *error += child;
             return false;
         }
