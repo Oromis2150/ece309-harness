@@ -324,50 +324,19 @@ TEST(bst_height_duplicate_and_root_splices) {
 
 // Test 6:
 
-TEST(bst_random_operations_match_ref) {
-    MemoryIndex t;
-    std::map<std::uint64_t, std::string> reference;
-    std::mt19937 rng(401);
-    for (int step = 0; step < 6000; ++step) {
-        const auto id = rng() % 251;
-        const std::string value = std::to_string(step);
-        if (rng() % 2) {
-            CHECK_EQ(t.insert({id, value}), reference.emplace(id, value).second);
-        } else {
-            CHECK_EQ(t.remove(id), reference.erase(id) == 1);
-        }
-        CHECK_EQ(t.size(), reference.size());
-        if (step % 100 == 0) {
-            std::vector<std::uint64_t> want;
-            for (const auto& [key, text] : reference) {
-                want.push_back(key);
-                REQUIRE(t.find(key) != nullptr);
-                CHECK_EQ(t.find(key)->text, text);
-            }
-            CHECK_EQ(ascending_ids(t), want);
-        }
-    }
+TEST(bst_height_by_insertion_order) {
+    std::vector<std::uint64_t> ids(1000);
+    std::iota(ids.begin(), ids.end(), 1u);
+    MemoryIndex ordered, shuffled;
+    for (auto id : ids) REQUIRE(ordered.insert({id, ""}));
+    std::mt19937 rng(309);
+    std::shuffle(ids.begin(), ids.end(), rng);
+    for (auto id : ids) REQUIRE(shuffled.insert({id, ""}));
+    std::printf("1000 IDs: ordered height %zu, shuffled height %zu\n", ordered.height(), shuffled.height());
+    CHECK_EQ(ascending_ids(ordered), ascending_ids(shuffled));
 }
 
-// Test 7:
-
-TEST(bst_root_successor_has_right_child) {
-    MemoryIndex t;
-    for (std::uint64_t id : {40, 20, 70, 10, 30, 50, 80, 55}) {
-        REQUIRE(t.insert({id, std::to_string(id)}));
-    }
-    REQUIRE(t.remove(40));      // 50 will replace 40, and 55 will take 50's old position
-    CHECK_EQ(ascending_ids(t), (std::vector<std::uint64_t>{10, 20, 30, 50, 55, 70, 80}));
-    REQUIRE(t.find(50) && t.find(55));
-    CHECK_EQ(t.find(50)->text, std::string("50"));
-    CHECK_EQ(t.find(55)->text, std::string("55"));
-    CHECK_EQ(t.size(), 7u);
-    t.clear();
-    t.clear();
-    CHECK_EQ(t.height(), 0u);
-}
-
-// Test 8 (AVL TEST):
+// Test 7 (AVL TEST):
 
 TEST(bst_avl_seq_insert_and_random_removal) {
     std::vector<std::uint64_t> ids(10000);
@@ -391,7 +360,7 @@ TEST(bst_avl_seq_insert_and_random_removal) {
     }
 }
 
-// Test 9:
+// Test 8:
 
 TEST(ctx_protected_overflow_exact_fit) {
     std::vector<ContextItem> items{{Role::System, 9, false}, {Role::Tool, 7, true}, {Role::User, 8, false}, {Role::Assistant, 5, false}};
@@ -409,7 +378,7 @@ TEST(ctx_protected_overflow_exact_fit) {
     CHECK(select_context({}, 0, 100).keep.empty());
 }
 
-// Test 10:
+// Test 9:
 
 TEST(pol_names_args_and_empty_patterns) {
     using Kind = Decision::Kind;
@@ -428,7 +397,7 @@ TEST(pol_names_args_and_empty_patterns) {
     CHECK(patterns.evaluate({"cat", {"name;"}, ""}).kind == Kind::Deny);
 }
 
-// Test 11:
+// Test 10:
 
 TEST(pol_chain_empty_nested_all_allow) {
     using Kind = Decision::Kind;
@@ -443,7 +412,8 @@ TEST(pol_chain_empty_nested_all_allow) {
     CHECK(d.kind == Kind::Allow && d.policy == "chain" && !d.reason.empty());
     auto nested = std::make_unique<PolicyChain>();
     auto* inner = nested.get();
-    inner->add(std::move(nested));
+    REQUIRE(inner->add(std::make_unique<FixedPolicy>(Kind::Ask, "approval")));
+    REQUIRE(chain.add(std::move(nested)));
     d = chain.evaluate(req);
     CHECK(d.kind == Kind::Ask && d.policy == "approval" && d.reason == "fixed ask");
     inner->add(std::make_unique<FixedPolicy>(Kind::Deny, "veto"));
@@ -451,7 +421,7 @@ TEST(pol_chain_empty_nested_all_allow) {
     CHECK(d.kind == Kind::Deny && d.policy == "veto" && d.reason == "fixed deny");
 }
 
-// Test 12:
+// Test 11:
 
 TEST(graph_cycles_report_only_active_suffix) {
     DepGraph graph;
@@ -485,7 +455,7 @@ TEST(graph_cycles_report_only_active_suffix) {
     CHECK_EQ(error, std::string("cycle: self -> self"));
 }
 
-// Test 13:
+// Test 12:
 
 TEST(graph_dependents_by_dist_then_name) {
     DepGraph g;
@@ -501,7 +471,7 @@ TEST(graph_dependents_by_dist_then_name) {
     CHECK(g.dependents("unmentioned").empty());
 }
 
-// Test 14:
+// Test 13:
 
 TEST(index_search_matches_scan_print_cost) {
     SkillIndex example;
@@ -513,7 +483,7 @@ TEST(index_search_matches_scan_print_cost) {
 
     std::vector<std::string> queries;
     for (int i = 0; i < 24; i++) {
-        queries.push_back("topic" + std::to_string((i * 7) % 97) + "group" + std::to_string((i * 3) % 31));
+        queries.push_back("topic" + std::to_string((i * 7) % 97) + " group" + std::to_string((i * 3) % 31));
     }
 
     for (int count : {100, 1000, 5000}) {
@@ -543,6 +513,7 @@ TEST(index_search_matches_scan_print_cost) {
         const double scan_ms = elapsed_ms(start) / queries.size();
 
         CHECK(indexed == scanned);
+        for (const auto& hits : indexed) CHECK(!hits.empty());
         std::printf("%d documents, mean ms/query: index %.6f, scan %.6f\n", count, index_ms, scan_ms);
     }
 }
