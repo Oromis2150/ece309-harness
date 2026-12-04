@@ -67,11 +67,14 @@ public:
     //   used. With capacity 0, does nothing.
     void put(const Key& key, Value value) {
         if (capacity_ == 0) return;
-        const auto it = map_.find(key);
-        it->second->value = std::move(value);
-        move_to_front(it->second);
-        return;
 
+        const auto it = map_.find(key);
+        if (it != map_.end()) {
+            it->second->value = std::move(value);
+            move_to_front(it->second);
+            return;
+        }
+        
         // Hold ownership until hash insertion succeeds
         std::unique_ptr<Node> node(new Node{key, std::move(value), nullptr, nullptr});
         if (size() == capacity_) {
